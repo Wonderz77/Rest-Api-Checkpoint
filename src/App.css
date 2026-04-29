@@ -1,0 +1,133 @@
+/* Main app container styling */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 3rem 2rem 4rem;
+}
+
+/* Hero section styling */
+.hero-section {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* Eyebrow text styling */
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Hero section paragraph max width */
+.hero-section p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* User list section grid layout */
+.user-list-section {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Status alert styling */
+.user-list-status {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--shadow);
+}
+
+/* User card styling with gradient background */
+.user-card {
+  text-align: left;
+  border-radius: 1.25rem;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.88), rgba(239, 246, 255, 0.82)),
+    var(--card-bg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect for user cards */
+.user-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px -28px rgba(37, 99, 235, 0.45);
+}
+
+/* Card body padding */
+.user-card .card-body {
+  padding: 1.5rem;
+}
+
+/* Card title margin */
+.user-card h2 {
+  margin-bottom: 0.5rem;
+}
+
+/* Paragraph margin in cards */
+.user-card p {
+  margin-bottom: 0.45rem;
+}
+
+/* Link styling in cards */
+.user-card a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Link hover effect */
+.user-card a:hover {
+  text-decoration: underline;
+}
+
+/* User meta text styling */
+.user-meta {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* User badge styling */
+.user-badge {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+}
+
+/* User details section with top border */
+.user-details {
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+/* Label text color */
+.label {
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .hero-section h1 {
+    font-size: 2.4rem;
+  }
+
+  .user-list-grid {
+    grid-template-columns: 1fr;
+  }
+}
